@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CamRecorder · Política de privacidad</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; color: #18181b; }
+  h1 { font-size: 26px; margin-bottom: 4px; } h2 { font-size: 19px; margin-top: 28px; }
+  .mut { color: #71717a; } li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Política de privacidad de la app CamRecorder</h1>
+<p class="mut">Vigente desde el 16 de diciembre de 2026.</p>
+
+<p>CamRecorder (paquete <code>com.camrecorder.vms</code>) es la app para Android de los sistemas de grabación de cámaras
+CamRecorder. Sirve para ver en vivo las cámaras, buscar grabaciones y recibir avisos de un servidor CamRecorder al que la
+persona fue invitada por su administrador.</p>
+
+<h2>Resumen</h2>
+<ul>
+  <li><b>No juntamos datos.</b> La app no manda información a sus desarrolladores ni a terceros con fines de publicidad,
+    análisis o venta. No tiene publicidad ni rastreadores.</li>
+  <li>Lo que la app usa queda <b>en el celular</b> o viaja <b>solo al servidor CamRecorder</b> de la empresa que dio el
+    acceso, por una conexión cifrada.</li>
+</ul>
+
+<h2>Qué datos usa la app y para qué</h2>
+<ul>
+  <li><b>Datos del servidor al que te sumaste</b> (dirección, llaves de la conexión privada y huella del certificado):
+    vienen del código QR que te da el administrador y se guardan cifrados en el celular. Sirven para conectarse solo a ese
+    servidor.</li>
+  <li><b>Usuario y sesión</b>: entrás con el usuario que te dio el administrador. La sesión la maneja el servidor de tu
+    empresa.</li>
+  <li><b>Modelo del celular</b>: se le manda al servidor de tu empresa al sumarte, para que el administrador sepa qué
+    celulares tienen acceso y pueda quitarlo.</li>
+  <li><b>Huella digital o bloqueo de pantalla</b>: si activás «Entrar con huella», el celular crea una llave en su chip
+    seguro. La huella nunca sale del celular ni la ve la app; el servidor solo recibe una firma que prueba que fuiste
+    vos.</li>
+  <li><b>Imágenes de cámaras, grabaciones y avisos</b>: se ven desde el servidor de tu empresa y no se guardan en el
+    celular salvo que descargues un video vos.</li>
+</ul>
+
+<h2>Conexión privada (VPN)</h2>
+<p>La app usa el servicio de VPN de Android (<code>VpnService</code>) para armar una conexión cifrada (WireGuard)
+<b>únicamente</b> entre la app y el servidor CamRecorder de tu empresa. Por esa conexión solo pasa el tráfico de la app
+hacia ese servidor: no se usa para navegar, no cambia tu dirección en Internet, no mira ni modifica el tráfico de otras
+apps y no se usa con fines publicitarios.</p>
+
+<h2>Avisos</h2>
+<p>Los avisos de tu servidor llegan por la conexión privada directa con ese servidor. Las notificaciones se muestran en
+el celular y no se comparten con nadie más.</p>
+
+<h2>Modo demostración</h2>
+<p>«Probar sin servidor» muestra imágenes de ejemplo que vienen dentro de la app. No se conecta a nada.</p>
+
+<h2>Con quién se comparten los datos</h2>
+<p>Con nadie más que el servidor CamRecorder de la empresa que te dio el acceso, que es quien los administra. Sus
+responsables deciden cuánto tiempo guardan las grabaciones y los registros.</p>
+
+<h2>Cómo borrar tus datos</h2>
+<ul>
+  <li>En la app: mantené apretado el servidor y tocá «Quitar de este celular». Se borran del celular los datos de ese
+    servidor y se le avisa al servidor para que quite el acceso.</li>
+  <li>Desinstalar la app borra todo lo que guardó en el celular.</li>
+  <li>Para lo que guarda el servidor de tu empresa, consultá a su administrador.</li>
+</ul>
+
+<h2>Menores</h2>
+<p>La app está pensada para personal de empresas que usan CamRecorder y no está dirigida a menores de edad.</p>
+
+<h2>Cambios y contacto</h2>
+<p>Si esta política cambia, se publica en esta misma página con la fecha nueva. Consultas:
+<a href="mailto:rub.dev.89@gmail.com">rub.dev.89@gmail.com</a>.</p>
+</body>
+</html>
